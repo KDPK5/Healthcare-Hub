@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en" data-default-theme="light" data-ui="v36-core" data-font="ibm-plex" data-pal="pro-v36-blue">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Healthcare Hub UK — Compliance &amp; Operations Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/person-file.css">
+  <link rel="stylesheet" href="/styles/core-ant.css">
+  <link rel="stylesheet" href="/styles/theme.css">
+  <link id="hhCyberStyles" rel="stylesheet" href="/styles/cyber-telemetry.css">
+</head>
+<body class="ant-layout ant-layout-has-sider">
+  <a class="skip" href="#hh-wf">Skip to content</a>
+  <aside class="side ant-layout-sider ant-layout-sider-light" aria-label="Main navigation">
+    <div class="brand"><span class="logo"><span class="ms msv" data-i="health_and_safety"><svg viewBox="0 0 960 960"
+            aria-hidden="true" focusable="false">
+            <path
+              d="M420 620H540V520H640V400H540V300H420V400H320V520H420ZM480 880Q341 845 250 720Q160 596 160 444V200L480 80L800 200V444Q800 596 710 720Q619 845 480 880ZM480 796Q584 763 652 664Q720 565 720 444V255L480 165L240 255V444Q240 565 308 664Q376 763 480 796ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">health_and_safety</span></span></span>
+      <div><b>Healthcare Hub UK</b><small>Example Organisation · Watford</small></div>
+    </div>
+    <nav id="nav" class="ant-menu ant-menu-root ant-menu-inline ant-menu-light"><a href="#15" data-go="15"
+        class="on ant-menu-item ant-menu-item-selected" aria-current="page"><span class="ms ant-menu-item-icon msv"
+          data-i="space_dashboard"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+            <path
+              d="M200 840Q167 840 144 816Q120 793 120 760V200Q120 167 144 144Q167 120 200 120H760Q793 120 816 144Q840 167 840 200V760Q840 793 816 816Q793 840 760 840ZM200 760H440V200H200Q200 200 200 200Q200 200 200 200V760Q200 760 200 760Q200 760 200 760ZM520 760H760Q760 760 760 760Q760 760 760 760V480H520ZM520 400H760V200Q760 200 760 200Q760 200 760 200H520Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">space_dashboard</span></span><span
+          class="lb ant-menu-title-content">Dashboard</span><span class="nb ant-badge-count">23</span></a><a href="#2"
+        data-go="2" class="ant-menu-item"><span class="ms ant-menu-item-icon msv" data-i="group"><svg
+            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+            <path
+              d="M40 800V688Q40 654 58 626Q75 597 104 582Q166 551 230 536Q294 520 360 520Q426 520 490 536Q554 551 616 582Q645 597 662 626Q680 654 680 688V800ZM760 800V680Q760 636 736 596Q711 555 666 526Q717 532 762 546Q807 561 846 582Q882 602 901 626Q920 651 920 680V800ZM360 480Q294 480 247 433Q200 386 200 320Q200 254 247 207Q294 160 360 160Q426 160 473 207Q520 254 520 320Q520 386 473 433Q426 480 360 480ZM600 480Q589 480 572 478Q555 475 544 472Q571 440 586 401Q600 362 600 320Q600 278 586 239Q571 200 544 168Q558 163 572 162Q586 160 600 160Q666 160 713 207Q760 254 760 320Q760 386 713 433Q666 480 600 480ZM120 720H600V688Q600 677 594 668Q589 659 580 654Q526 627 471 614Q416 600 360 600Q304 600 249 614Q194 627 140 654Q131 659 126 668Q120 677 120 688ZM360 400Q393 400 416 376Q440 353 440 320Q440 287 416 264Q393 240 360 240Q327 240 304 264Q280 287 280 320Q280 353 304 376Q327 400 360 400ZM360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720ZM360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">group</span></span><span
+          class="lb ant-menu-title-content">Staff</span><span class="nb ant-badge-count">6</span></a><a href="#5"
+        data-go="5" class="ant-menu-item"><span class="ms ant-menu-item-icon msv" data-i="ambulance"><svg
+            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+            <path
+              d="M440 160V0H520V160ZM263 217 143 97 200 40 320 160ZM160 920Q143 920 132 908Q120 897 120 880V560L204 320Q210 302 226 291Q241 280 260 280H360V200H491Q467 234 454 274Q440 315 440 360Q440 360 440 360Q440 360 440 360H274L215 520H491Q508 544 529 564Q550 585 576 600H200V760H760V637Q781 634 801 628Q821 622 840 613V880Q840 897 828 908Q817 920 800 920H760Q743 920 732 908Q720 897 720 880V840H240V880Q240 897 228 908Q217 920 200 920ZM240 720H360Q377 720 388 708Q400 697 400 680Q400 663 388 652Q377 640 360 640H240ZM720 720V640H600Q583 640 572 652Q560 663 560 680Q560 697 572 708Q583 720 600 720ZM200 600V760V600Q200 600 200 600Q200 600 200 600Q200 600 200 600Q200 600 200 600ZM691 450 830 312 788 270 691 365 652 326 610 369ZM720 160Q803 160 862 218Q920 277 920 360Q920 443 862 502Q803 560 720 560Q637 560 578 502Q520 443 520 360Q520 277 578 218Q637 160 720 160Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">ambulance</span></span><span
+          class="lb ant-menu-title-content">Vehicles</span><span class="nb am ant-badge-count">3</span></a><a
+        href="#23" data-go="23" class="ant-menu-item"><span class="ms ant-menu-item-icon msv"
+          data-i="verified_user"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+            <path
+              d="M438 622 664 396 607 339 438 508 354 424 297 481ZM480 880Q341 845 250 720Q160 596 160 444V200L480 80L800 200V444Q800 596 710 720Q619 845 480 880ZM480 796Q584 763 652 664Q720 565 720 444V255L480 165L240 255V444Q240 565 308 664Q376 763 480 796ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">verified_user</span></span><span
+          class="lb ant-menu-title-content">Compliance</span><span class="nb rd ant-badge-count">1</span></a><a
+        href="#6" data-go="6" class="ant-menu-item"><span class="ms ant-menu-item-icon msv" data-i="domain"><svg
+            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+            <path
+              d="M80 840V120H480V280H880V840ZM160 760H240V680H160ZM160 600H240V520H160ZM160 440H240V360H160ZM160 280H240V200H160ZM320 760H400V680H320ZM320 600H400V520H320ZM320 440H400V360H320ZM320 280H400V200H320ZM480 760H800V360H480V440H560V520H480V600H560V680H480ZM640 520V440H720V520ZM640 680V600H720V680Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">domain</span></span><span
+          class="lb ant-menu-title-content">Premises safety</span></a><a href="#4" data-go="4"
+        class="ant-menu-item"><span class="ms ant-menu-item-icon msv" data-i="calendar_month"><svg viewBox="0 0 960 960"
+            aria-hidden="true" focusable="false">
+            <path
+              d="M200 880Q167 880 144 856Q120 833 120 800V240Q120 207 144 184Q167 160 200 160H240V80H320V160H640V80H720V160H760Q793 160 816 184Q840 207 840 240V800Q840 833 816 856Q793 880 760 880ZM200 800H760Q760 800 760 800Q760 800 760 800V400H200V800Q200 800 200 800Q200 800 200 800ZM200 320H760V240Q760 240 760 240Q760 240 760 240H200Q200 240 200 240Q200 240 200 240ZM200 320V240Q200 240 200 240Q200 240 200 240Q200 240 200 240Q200 240 200 240V320ZM480 560Q463 560 452 548Q440 537 440 520Q440 503 452 492Q463 480 480 480Q497 480 508 492Q520 503 520 520Q520 537 508 548Q497 560 480 560ZM320 560Q303 560 292 548Q280 537 280 520Q280 503 292 492Q303 480 320 480Q337 480 348 492Q360 503 360 520Q360 537 348 548Q337 560 320 560ZM640 560Q623 560 612 548Q600 537 600 520Q600 503 612 492Q623 480 640 480Q657 480 668 492Q680 503 680 520Q680 537 668 548Q657 560 640 560ZM480 720Q463 720 452 708Q440 697 440 680Q440 663 452 652Q463 640 480 640Q497 640 508 652Q520 663 520 680Q520 697 508 708Q497 720 480 720ZM280 680Q280 663 292 652Q303 640 320 640Q337 640 348 652Q360 663 360 680Q360 697 348 708Q337 720 320 720Q303 720 292 708Q280 697 280 680ZM640 720Q623 720 612 708Q600 697 600 680Q600 663 612 652Q623 640 640 640Q657 640 668 652Q680 663 680 680Q680 697 668 708Q657 720 640 720Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">calendar_month</span></span><span
+          class="lb ant-menu-title-content">Work planner</span></a><a href="#7" data-go="7" class="ant-menu-item"><span
+          class="ms ant-menu-item-icon msv" data-i="analytics"><svg viewBox="0 0 960 960" aria-hidden="true"
+            focusable="false">
+            <path
+              d="M280 680H360V480H280ZM600 680H680V280H600ZM440 680H520V560H440ZM440 480H520V400H440ZM200 840Q167 840 144 816Q120 793 120 760V200Q120 167 144 144Q167 120 200 120H760Q793 120 816 144Q840 167 840 200V760Q840 793 816 816Q793 840 760 840ZM200 760H760Q760 760 760 760Q760 760 760 760V200Q760 200 760 200Q760 200 760 200H200Q200 200 200 200Q200 200 200 200V760Q200 760 200 760Q200 760 200 760ZM200 200Q200 200 200 200Q200 200 200 200V760Q200 760 200 760Q200 760 200 760Q200 760 200 760Q200 760 200 760V200Q200 200 200 200Q200 200 200 200Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">analytics</span></span><span
+          class="lb ant-menu-title-content">Reports</span></a><a href="#12" data-go="12" class="ant-menu-item"><span
+          class="ms ant-menu-item-icon msv" data-i="settings"><svg viewBox="0 0 960 960" aria-hidden="true"
+            focusable="false">
+            <path
+              d="M370 880 354 752Q341 747 330 740Q318 733 307 725L188 775L78 585L181 507Q180 500 180 494Q180 487 180 480Q180 473 180 466Q180 460 181 453L78 375L188 185L307 235Q318 227 330 220Q342 213 354 208L370 80H590L606 208Q619 213 630 220Q642 227 653 235L772 185L882 375L779 453Q780 460 780 466Q780 473 780 480Q780 487 780 494Q780 500 778 507L881 585L771 775L653 725Q642 733 630 740Q618 747 606 752L590 880ZM440 800H519L533 694Q564 686 590 670Q617 655 639 633L738 674L777 606L691 541Q696 527 698 512Q700 496 700 480Q700 464 698 448Q696 433 691 419L777 354L738 286L639 328Q617 305 590 290Q564 274 533 266L520 160H441L427 266Q396 274 370 290Q343 305 321 327L222 286L183 354L269 418Q264 433 262 448Q260 463 260 480Q260 496 262 511Q264 526 269 541L183 606L222 674L321 632Q343 655 370 670Q396 686 427 694ZM482 620Q540 620 581 579Q622 538 622 480Q622 422 581 381Q540 340 482 340Q423 340 382 381Q342 422 342 480Q342 538 382 579Q423 620 482 620ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">settings</span></span><span
+          class="lb ant-menu-title-content">Settings</span></a></nav>
+  </aside>
+  <div class="mainwrap ant-layout">
+    <header class="top ant-layout-header">
+      <button class="ib only-sm" id="menuB" aria-label="Menu"><span class="ms msv" data-i="menu"><svg
+            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+            <path d="M120 720V640H840V720ZM120 520V440H840V520ZM120 320V240H840V320Z"></path>
+          </svg><span class="mst" aria-hidden="true">menu</span></span></button>
+      <div class="crumbs" hidden><span id="crumbG">Home</span><b id="crumbP">My work</b></div>
+      <div class="sp"></div>
+      <button class="ib srch" id="srchB" title="Search (Ctrl+K)"><span class="ms msv" data-i="search"><svg
+            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+            <path
+              d="M784 840 532 588Q502 612 463 626Q424 640 380 640Q271 640 196 564Q120 489 120 380Q120 271 196 196Q271 120 380 120Q489 120 564 196Q640 271 640 380Q640 424 626 463Q612 502 588 532L840 784ZM380 560Q455 560 508 508Q560 455 560 380Q560 305 508 252Q455 200 380 200Q305 200 252 252Q200 305 200 380Q200 455 252 508Q305 560 380 560Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">search</span></span><span class="lbl">Search</span><kbd>Ctrl
+          K</kbd></button>
+      <div class="tm" id="tmW"><button class="ib datechip" id="dateB"
+          title="Demo date – move it forward to see follow-ups escalate"><span class="ms msv" data-i="schedule"><svg
+              viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+              <path
+                d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+              </path>
+            </svg><span class="mst" aria-hidden="true">schedule</span></span><span id="dateT">22 Oct
+            2026</span></button>
+        <div class="tm-pop" id="tmPop" role="menu"><b>Time machine</b><small>Move the demo date to watch follow-ups go
+            overdue and escalate.</small>
+          <div class="tm-row"><button data-tm="1">+1 day</button><button data-tm="7">+1 week</button><button
+              data-tm="14">+2 weeks</button></div><button class="tm-reset" data-tm="0">Back to 22 Oct 2026</button>
+          <div id="tmLog"></div>
+        </div>
+      </div>
+      <label class="viewas" title="Switch person – each sees only their own pages and buttons"><span class="ms msv"
+          data-i="badge"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+            <path
+              d="M160 880Q127 880 104 856Q80 833 80 800V360Q80 327 104 304Q127 280 160 280H360V160Q360 127 384 104Q407 80 440 80H520Q553 80 576 104Q600 127 600 160V280H800Q833 280 856 304Q880 327 880 360V800Q880 833 856 856Q833 880 800 880ZM160 800H800Q800 800 800 800Q800 800 800 800V360Q800 360 800 360Q800 360 800 360H600Q600 393 576 416Q553 440 520 440H440Q407 440 384 416Q360 393 360 360H160Q160 360 160 360Q160 360 160 360V800Q160 800 160 800Q160 800 160 800ZM240 720H480V702Q480 685 470 670Q461 656 444 648Q424 639 404 634Q383 630 360 630Q337 630 316 634Q296 639 276 648Q259 656 250 670Q240 685 240 702ZM560 660H720V600H560ZM360 600Q385 600 402 582Q420 565 420 540Q420 515 402 498Q385 480 360 480Q335 480 318 498Q300 515 300 540Q300 565 318 582Q335 600 360 600ZM560 540H720V480H560ZM440 360H520V160H440ZM480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">badge</span></span><span class="lbl">View as</span><select
+          id="roleSel" aria-label="View as">
+          <option value="rm">Dr. A. Vance · Registered Manager</option>
+          <option value="dir">Rachel Hughes · Director (deputy Registered Manager)</option>
+          <option value="hr">Sarah Jenkins · HR Lead</option>
+          <option value="fleet">Dave Evans · Fleet Lead</option>
+          <option value="gov">Dr. Helen Price · Governance &amp; IPC Lead</option>
+          <option value="disp">Priya Nair · Dispatcher</option>
+          <option value="crew">Alex Morgan · Crew – Paramedic / Driver</option>
+          <option value="cand">Jordan Reed · Candidate (portal)</option>
+          <option value="aud">J. Whitmore · External auditor (read-only)</option>
+          <option value="pres">Presenter · Demo overview (read-only)</option>
+        </select></label>
+      <button class="ib ant-btn ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-icon-only" id="bellB"
+        aria-label="Alerts"><span class="ant-badge"><span class="ms msv" data-i="notifications"><svg
+              viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+              <path
+                d="M160 760V680H240V400Q240 317 290 252Q340 188 420 168V140Q420 115 438 98Q455 80 480 80Q505 80 522 98Q540 115 540 140V168Q620 188 670 252Q720 317 720 400V680H800V760ZM480 460Q480 460 480 460Q480 460 480 460Q480 460 480 460Q480 460 480 460ZM480 880Q447 880 424 856Q400 833 400 800H560Q560 833 536 856Q513 880 480 880ZM320 680H640V400Q640 334 593 287Q546 240 480 240Q414 240 367 287Q320 334 320 400Z">
+              </path>
+            </svg><span class="mst" aria-hidden="true">notifications</span></span><span class="dotn ant-badge-count"
+            id="bellN" style="display:none"></span></span></button>
+      <div class="more" id="moreW"><button
+          class="ib ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined" id="moreB"
+          aria-haspopup="menu" aria-expanded="false" aria-controls="morePop" title="Demo tools"><span class="ms msv"
+            data-i="science"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+              <path
+                d="M200 840Q149 840 128 794Q106 749 138 710L360 440V200H320Q303 200 292 188Q280 177 280 160Q280 143 292 132Q303 120 320 120H640Q657 120 668 132Q680 143 680 160Q680 177 668 188Q657 200 640 200H600V440L822 710Q854 749 832 794Q811 840 760 840ZM200 760H760L520 468V200H440V468ZM480 480Z">
+              </path>
+            </svg><span class="mst" aria-hidden="true">science</span></span><span class="lbl dm">Demo</span></button>
+        <div class="more-pop" id="morePop" role="menu" hidden>
+          <div class="mh" role="presentation">Demo tools</div>
+          <button class="mi" id="dateMI" role="menuitem"><span class="ms msv" data-i="schedule"><svg
+                viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                <path
+                  d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                </path>
+              </svg><span class="mst" aria-hidden="true">schedule</span></span><span class="lbl">Demo date</span><span
+              class="cnt" id="dateMIt">22 Oct 2026</span></button>
+          <button class="mi" id="tourB" role="menuitem"><span class="ms msv" data-i="tour"><svg viewBox="0 0 960 960"
+                aria-hidden="true" focusable="false">
+                <path
+                  d="M200 880V80H280V160H840L760 360L840 560H280V880ZM280 240V360V480ZM500 440Q533 440 556 416Q580 393 580 360Q580 327 556 304Q533 280 500 280Q467 280 444 304Q420 327 420 360Q420 393 444 416Q467 440 500 440ZM280 480H722L674 360L722 240H280Z">
+                </path>
+              </svg><span class="mst" aria-hidden="true">tour</span></span><span class="lbl">Guided tour</span></button>
+          <button class="mi" id="shB" role="menuitem" hidden><span class="ms msv" data-i="group"><svg
+                viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                <path
+                  d="M40 800V688Q40 654 58 626Q75 597 104 582Q166 551 230 536Q294 520 360 520Q426 520 490 536Q554 551 616 582Q645 597 662 626Q680 654 680 688V800ZM760 800V680Q760 636 736 596Q711 555 666 526Q717 532 762 546Q807 561 846 582Q882 602 901 626Q920 651 920 680V800ZM360 480Q294 480 247 433Q200 386 200 320Q200 254 247 207Q294 160 360 160Q426 160 473 207Q520 254 520 320Q520 386 473 433Q426 480 360 480ZM600 480Q589 480 572 478Q555 475 544 472Q571 440 586 401Q600 362 600 320Q600 278 586 239Q571 200 544 168Q558 163 572 162Q586 160 600 160Q666 160 713 207Q760 254 760 320Q760 386 713 433Q666 480 600 480ZM120 720H600V688Q600 677 594 668Q589 659 580 654Q526 627 471 614Q416 600 360 600Q304 600 249 614Q194 627 140 654Q131 659 126 668Q120 677 120 688ZM360 400Q393 400 416 376Q440 353 440 320Q440 287 416 264Q393 240 360 240Q327 240 304 264Q280 287 280 320Q280 353 304 376Q327 400 360 400ZM360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720ZM360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Z">
+                </path>
+              </svg><span class="mst" aria-hidden="true">group</span></span><span class="pre">Shared demo · </span><span
+              class="lbl">Private</span></button>
+          <button class="mi" id="arcB" role="menuitem" hidden><span class="ms msv" data-i="inventory_2"><svg
+                viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                <path
+                  d="M200 880Q167 880 144 856Q120 833 120 800V349Q102 338 91 320Q80 303 80 280V160Q80 127 104 104Q127 80 160 80H800Q833 80 856 104Q880 127 880 160V280Q880 303 869 320Q858 338 840 349V800Q840 833 816 856Q793 880 760 880ZM200 360V800Q200 800 200 800Q200 800 200 800H760Q760 800 760 800Q760 800 760 800V360ZM160 280H800Q800 280 800 280Q800 280 800 280V160Q800 160 800 160Q800 160 800 160H160Q160 160 160 160Q160 160 160 160V280Q160 280 160 280Q160 280 160 280ZM360 560H600V480H360ZM480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Q480 580 480 580Z">
+                </path>
+              </svg><span class="mst" aria-hidden="true">inventory_2</span></span><span class="lbl2">Audit
+              archive</span><span class="cnt" id="arcn">0</span></button>
+        </div>
+      </div>
+      <div class="pal-wrap" id="palW">
+        <button type="button" class="ib ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined" id="palB"
+          aria-haspopup="menu" aria-expanded="false" aria-controls="palPop" title="Choose colour palette or module pairing">
+          <span class="ms">style</span><span class="pal-dots" id="palDots" aria-hidden="true"><i></i><i></i></span><span class="lbl">Palette</span>
+        </button>
+        <div class="pal-pop" id="palPop" role="menu" aria-label="Colour palettes" hidden></div>
+      </div>
+      <button type="button" class="ib ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined" id="themeB"
+        aria-label="Toggle Light or Dark theme" title="Switch Light / Dark view"><span class="ms">light_mode</span><span
+          class="lbl">Light mode</span></button>
+      <div class="me"><span class="av ant-avatar ant-avatar-circle" id="meAv">AV</span>
+        <div><b id="meN">Dr. A. Vance</b><small id="meT">Registered Manager</small></div>
+      </div>
+    </header>
+    <div id="banner" class="banner ant-alert ant-alert-warning ant-alert-banner" style="display:none"></div>
+    <div id="scroller" class="scroller ant-layout-content"><noscript>
+        <div class="nojs"><b>Read-only preview.</b>&nbsp;This viewer has JavaScript switched off, so buttons and forms
+          will not work. Download the file and open it in a web browser (Edge, Chrome, Safari or Firefox) to use the
+          demo.</div>
+      </noscript>
+      <main id="hh-wf">
+        <div class="wf enter">
+          <div class="pc">
+            <div class="pc-head wf-h">
+              <nav class="ant-breadcrumb pc-bc" aria-label="Breadcrumb">
+                <ol>
+                  <li class="ant-breadcrumb-item"><span class="ant-breadcrumb-link">Watford</span></li>
+                  <li class="ant-breadcrumb-separator" aria-hidden="true">/</li>
+                  <li class="ant-breadcrumb-item"><span class="ant-breadcrumb-link">Dashboard</span></li>
+                  <li class="ant-breadcrumb-separator" aria-hidden="true">/</li>
+                  <li class="ant-breadcrumb-item"><span class="ant-breadcrumb-link" aria-current="page">My work</span>
+                  </li>
+                </ol>
+              </nav>
+              <div class="pc-tr">
+                <div class="pc-tl wf-ht">
+                  <h1>Dashboard</h1><button type="button"
+                    class="pc-help ant-btn ant-btn-text ant-btn-sm ant-btn-icon-only" data-act="about" data-n="15"
+                    aria-expanded="false" aria-label="How this page works" title="How this page works"
+                    tabindex="-1"><span class="ms msv" data-i="help"><svg viewBox="0 0 960 960" aria-hidden="true"
+                        focusable="false">
+                        <path
+                          d="M478 720Q499 720 514 706Q528 691 528 670Q528 649 514 634Q499 620 478 620Q457 620 442 634Q428 649 428 670Q428 691 442 706Q457 720 478 720ZM442 566H516Q516 533 524 514Q531 495 566 462Q592 436 607 412Q622 389 622 356Q622 300 581 270Q540 240 484 240Q427 240 392 270Q356 300 342 342L408 368Q413 350 430 329Q448 308 484 308Q516 308 532 326Q548 343 548 364Q548 384 536 402Q524 419 506 434Q462 473 452 493Q442 513 442 566ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                        </path>
+                      </svg><span class="mst" aria-hidden="true">help</span></span></button>
+                </div>
+                <div class="pc-ex wf-a"><button
+                    class="wf-btn ghost ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+                    data-act="reset" type="button" aria-label="Reset demo data" title="Reset demo data"
+                    tabindex="-1"><span class="ant-btn-icon"><span class="ms msv" data-i="restart_alt"><svg
+                          viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                          <path
+                            d="M440 838Q319 823 240 732Q160 642 160 520Q160 454 186 394Q212 333 260 288L317 345Q279 379 260 424Q240 469 240 520Q240 608 296 676Q352 743 440 758ZM520 838V758Q607 742 664 675Q720 608 720 520Q720 420 650 350Q580 280 480 280H477L521 324L465 380L325 240L465 100L521 156L477 200H480Q614 200 707 293Q800 386 800 520Q800 641 720 732Q641 822 520 838Z">
+                          </path>
+                        </svg><span class="mst" aria-hidden="true">restart_alt</span></span></span><span>Reset demo
+                      data</span></button></div>
+              </div>
+              <div class="pc-desc"><span class="pc-dt" title="The jobs waiting for you, most urgent first.">The jobs
+                  waiting for you, most urgent first.</span><button
+                  class="wf-link ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm"
+                  data-act="about" data-n="15" aria-expanded="false" tabindex="-1"><span>How this works</span></button>
+              </div>
+              <div class="ant-tabs ant-tabs-top pc-tabs">
+                <nav class="ant-tabs-nav mod-tabs" aria-label="Dashboard">
+                  <div class="ant-tabs-nav-wrap">
+                    <div class="ant-tabs-nav-list">
+                      <div class="ant-tabs-tab"><button class="ant-tabs-tab-btn" data-act="go" data-m="Dashboard"
+                          data-n="1" tabindex="-1">Overview</button></div>
+                      <div class="ant-tabs-tab ant-tabs-tab-active"><button class="ant-tabs-tab-btn on" data-act="go"
+                          data-m="Dashboard" data-n="15" aria-current="page" tabindex="-1">My work</button></div>
+                    </div>
+                  </div>
+                  <div class="ant-tabs-extra-content"></div>
+                </nav>
+              </div>
+            </div>
+            <div class="pc-body">
+              <div class="wf-k pc-kpis">
+                <div class="ant-card ant-card-bordered kpi blue" data-act="wkArea" role="button" tabindex="-1"
+                  data-a="All" aria-label="Waiting for you: 23. Across all workflows">
+                  <div class="ant-card-body">
+                    <div class="ant-statistic">
+                      <div class="ant-statistic-header"><small class="ant-statistic-title">Waiting for you</small><span
+                          class="kpi-ic"><span class="ms msv" data-i="info"><svg viewBox="0 0 960 960"
+                              aria-hidden="true" focusable="false">
+                              <path
+                                d="M440 680H520V440H440ZM520 320Q520 303 508 292Q497 280 480 280Q463 280 452 292Q440 303 440 320Q440 337 452 348Q463 360 480 360Q497 360 508 348Q520 337 520 320ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                              </path>
+                            </svg><span class="mst" aria-hidden="true">info</span></span></span></div>
+                      <div class="ant-statistic-content"><b class="ant-statistic-content-value">23</b></div><span
+                        class="kpi-f">Across all workflows<span class="kpi-go"><span class="ms msv"
+                            data-i="chevron_right"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                              <path d="M504 480 320 296 376 240 616 480 376 720 320 664Z"></path>
+                            </svg><span class="mst" aria-hidden="true">chevron_right</span></span></span></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="ant-card ant-card-bordered kpi red" data-act="wkUrg" role="button" tabindex="-1"
+                  data-k="red" aria-label="Overdue or escalated: 7. Owner, lead or manager told">
+                  <div class="ant-card-body">
+                    <div class="ant-statistic">
+                      <div class="ant-statistic-header"><small class="ant-statistic-title">Overdue or
+                          escalated</small><span class="kpi-ic"><span class="ms msv" data-i="error"><svg
+                              viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                              <path
+                                d="M480 680Q497 680 508 668Q520 657 520 640Q520 623 508 612Q497 600 480 600Q463 600 452 612Q440 623 440 640Q440 657 452 668Q463 680 480 680ZM440 520H520V280H440ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                              </path>
+                            </svg><span class="mst" aria-hidden="true">error</span></span></span></div>
+                      <div class="ant-statistic-content"><b class="ant-statistic-content-value">7</b></div><span
+                        class="kpi-f">Owner, lead or manager told<span class="kpi-go"><span class="ms msv"
+                            data-i="chevron_right"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                              <path d="M504 480 320 296 376 240 616 480 376 720 320 664Z"></path>
+                            </svg><span class="mst" aria-hidden="true">chevron_right</span></span></span></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="ant-card ant-card-bordered kpi purple" data-act="wkUrg" role="button" tabindex="-1"
+                  data-k="purple" aria-label="Needs your sign-off: 4. Second-person decisions">
+                  <div class="ant-card-body">
+                    <div class="ant-statistic">
+                      <div class="ant-statistic-header"><small class="ant-statistic-title">Needs your
+                          sign-off</small><span class="kpi-ic"><span class="ms msv" data-i="how_to_reg"><svg
+                              viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                              <path
+                                d="M80 800V688Q80 655 97 626Q114 597 144 582Q195 556 259 538Q323 520 400 520Q430 520 458 523Q487 526 514 532L444 602Q433 600 422 600Q412 600 400 600Q329 600 272 617Q216 634 180 654Q171 659 166 668Q160 677 160 688V720H410L490 800ZM622 816 484 678 540 622 622 704 824 502 880 558ZM400 480Q334 480 287 433Q240 386 240 320Q240 254 287 207Q334 160 400 160Q466 160 513 207Q560 254 560 320Q560 386 513 433Q466 480 400 480ZM410 720Q410 720 410 720Q410 720 410 720Q410 720 410 720Q410 720 410 720Q410 720 410 720Q410 720 410 720ZM400 400Q433 400 456 376Q480 353 480 320Q480 287 456 264Q433 240 400 240Q367 240 344 264Q320 287 320 320Q320 353 344 376Q367 400 400 400ZM400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Z">
+                              </path>
+                            </svg><span class="mst" aria-hidden="true">how_to_reg</span></span></span></div>
+                      <div class="ant-statistic-content"><b class="ant-statistic-content-value">4</b></div><span
+                        class="kpi-f">Second-person decisions<span class="kpi-go"><span class="ms msv"
+                            data-i="chevron_right"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                              <path d="M504 480 320 296 376 240 616 480 376 720 320 664Z"></path>
+                            </svg><span class="mst" aria-hidden="true">chevron_right</span></span></span></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="ant-card ant-card-bordered kpi green" data-act="go" role="button" tabindex="-1" data-n="14"
+                  aria-label="Your actions in this demo: 0. Time-stamped in the audit trail">
+                  <div class="ant-card-body">
+                    <div class="ant-statistic">
+                      <div class="ant-statistic-header"><small class="ant-statistic-title">Your actions in this
+                          demo</small><span class="kpi-ic"><span class="ms msv" data-i="check_circle"><svg
+                              viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                              <path
+                                d="M424 664 706 382 650 326 424 552 310 438 254 494ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                              </path>
+                            </svg><span class="mst" aria-hidden="true">check_circle</span></span></span></div>
+                      <div class="ant-statistic-content"><b class="ant-statistic-content-value">0</b></div><span
+                        class="kpi-f">Time-stamped in the audit trail<span class="kpi-go"><span class="ms msv"
+                            data-i="chevron_right"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                              <path d="M504 480 320 296 376 240 616 480 376 720 320 664Z"></path>
+                            </svg><span class="mst" aria-hidden="true">chevron_right</span></span></span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <section class="wf-card ant-card ant-card-bordered">
+                <div class="wf-ch ant-card-head">
+                  <div class="ant-card-head-wrapper">
+                    <div class="ant-card-head-title">
+                      <h2>Your tasks <span class="wf-mut">(23)</span></h2>
+                    </div>
+                  </div>
+                </div>
+                <div class="ant-card-body">
+                  <div class="wf-filters rec-f wk-f"><label class="rec-l nl34"><span class=" sr-only">Search</span><span
+                        class="ant-input-affix-wrapper tf-q"><span class="ms msv" data-i="search"><svg
+                            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M784 840 532 588Q502 612 463 626Q424 640 380 640Q271 640 196 564Q120 489 120 380Q120 271 196 196Q271 120 380 120Q489 120 564 196Q640 271 640 380Q640 424 626 463Q612 502 588 532L840 784ZM380 560Q455 560 508 508Q560 455 560 380Q560 305 508 252Q455 200 380 200Q305 200 252 252Q200 305 200 380Q200 455 252 508Q305 560 380 560Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">search</span></span><input type="search"
+                          class="ant-input wk-q" placeholder="Name, reference or text…"
+                          aria-label="Search your tasks"></span></label><label class="rec-l nl34"><span
+                        class=" sr-only">Area</span><select data-chg="wkAreaSel" aria-label="Filter by area"
+                        class="ant-sel">
+                        <option value="All">All areas (23)</option>
+                        <option value="Onboarding">Onboarding (3)</option>
+                        <option value="Fleet">Fleet (3)</option>
+                        <option value="Incidents">Incidents (2)</option>
+                        <option value="Audits">Audits (2)</option>
+                        <option value="Planner">Planner (2)</option>
+                        <option value="Escalations">Escalations (2)</option>
+                        <option value="Policies">Policies (1)</option>
+                        <option value="Governance">Governance (1)</option>
+                        <option value="Complaints">Complaints (1)</option>
+                        <option value="Safeguarding">Safeguarding (1)</option>
+                        <option value="Notifications">Notifications (1)</option>
+                        <option value="Data protection">Data protection (1)</option>
+                        <option value="Rota">Rota (1)</option>
+                        <option value="Shifts">Shifts (2)</option>
+                      </select></label></div>
+                  <div class="wk-list">
+                    <div class="wf-task row-click" data-act="go" data-n="16" data-sel="ST-0088" role="button"
+                      tabindex="-1" aria-label="Approve Maya Collins for role (Technician) – open"><span
+                        class="ic"><span class="ms msv" data-i="how_to_reg"><svg viewBox="0 0 960 960"
+                            aria-hidden="true" focusable="false">
+                            <path
+                              d="M80 800V688Q80 655 97 626Q114 597 144 582Q195 556 259 538Q323 520 400 520Q430 520 458 523Q487 526 514 532L444 602Q433 600 422 600Q412 600 400 600Q329 600 272 617Q216 634 180 654Q171 659 166 668Q160 677 160 688V720H410L490 800ZM622 816 484 678 540 622 622 704 824 502 880 558ZM400 480Q334 480 287 433Q240 386 240 320Q240 254 287 207Q334 160 400 160Q466 160 513 207Q560 254 560 320Q560 386 513 433Q466 480 400 480ZM410 720Q410 720 410 720Q410 720 410 720Q410 720 410 720Q410 720 410 720Q410 720 410 720Q410 720 410 720ZM400 400Q433 400 456 376Q480 353 480 320Q480 287 456 264Q433 240 400 240Q367 240 344 264Q320 287 320 320Q320 353 344 376Q367 400 400 400ZM400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Q400 320 400 320Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">how_to_reg</span></span></span>
+                      <div class="tx"><b>Approve Maya Collins for role (Technician)</b><span>Onboarding · Submitted by
+                          Sarah Jenkins 14 Nov 2026, 16:10</span></div><span
+                        class="wf-st k-purple ant-tag ant-tag-outlined ant-tag-purple tg-nw" title="sign-off"><span
+                          class="ms msv" data-i="gavel"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M160 840V760H640V840ZM386 646 160 420 244 334 472 560ZM640 392 414 164 500 80 726 306ZM824 800 302 278 358 222 880 744Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">gavel</span></span>Your sign-off</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="20" data-sel="DEF-080" role="button"
+                      tabindex="-1" aria-label="Return AMB-02 to service (DEF-080) – open"><span class="ic"><span
+                          class="ms msv" data-i="directions_car"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M240 760V800Q240 817 228 828Q217 840 200 840H160Q143 840 132 828Q120 817 120 800V480L204 240Q210 222 226 211Q241 200 260 200H700Q719 200 734 211Q750 222 756 240L840 480V800Q840 817 828 828Q817 840 800 840H760Q743 840 732 828Q720 817 720 800V760ZM232 400H728L686 280H274ZM200 480V680ZM300 640Q325 640 342 622Q360 605 360 580Q360 555 342 538Q325 520 300 520Q275 520 258 538Q240 555 240 580Q240 605 258 622Q275 640 300 640ZM660 640Q685 640 702 622Q720 605 720 580Q720 555 702 538Q685 520 660 520Q635 520 618 538Q600 555 600 580Q600 605 618 622Q635 640 660 640ZM200 680H760V480H200Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">directions_car</span></span></span>
+                      <div class="tx"><b>Return AMB-02 to service (DEF-080)</b><span>Fleet · Signed off by Dave Evans 14
+                          Nov 2026, 15:40</span></div><span
+                        class="wf-st k-purple ant-tag ant-tag-outlined ant-tag-purple tg-nw" title="sign-off"><span
+                          class="ms msv" data-i="gavel"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M160 840V760H640V840ZM386 646 160 420 244 334 472 560ZM640 392 414 164 500 80 726 306ZM824 800 302 278 358 222 880 744Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">gavel</span></span>Your sign-off</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="27" data-sel="POL-04" role="button"
+                      tabindex="-1" aria-label="Publish HR-07 v1 – open"><span class="ic"><span class="ms msv"
+                          data-i="publish"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M440 800V474L336 578L280 520L480 320L680 520L624 578L520 474V800ZM160 360V240Q160 207 184 184Q207 160 240 160H720Q753 160 776 184Q800 207 800 240V360H720V240Q720 240 720 240Q720 240 720 240H240Q240 240 240 240Q240 240 240 240V360Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">publish</span></span></span>
+                      <div class="tx"><b>Publish HR-07 v1</b><span>Policies · Preventing harassment and sexual
+                          harassment · drafted by Sarah Jenkins</span></div><span
+                        class="wf-st k-purple ant-tag ant-tag-outlined ant-tag-purple tg-nw" title="person"><span
+                          class="ms msv" data-i="gavel"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M160 840V760H640V840ZM386 646 160 420 244 334 472 560ZM640 392 414 164 500 80 726 306ZM824 800 302 278 358 222 880 744Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">gavel</span></span>Second person</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="34" data-sel="" role="button" tabindex="-1"
+                      aria-label="Approve shift swap SW-04 – open"><span class="ic"><span class="ms msv"
+                          data-i="swap_horiz"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M280 800 80 600 280 400 336 457 233 560H520V640H233L336 743ZM680 560 624 503 727 400H440V320H727L624 217L680 160L880 360Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">swap_horiz</span></span></span>
+                      <div class="tx"><b>Approve shift swap SW-04</b><span>Shifts · Lee Davies ↔ Tom Hughes</span></div>
+                      <span class="wf-st k-purple ant-tag ant-tag-outlined ant-tag-purple tg-nw" title="person"><span
+                          class="ms msv" data-i="gavel"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M160 840V760H640V840ZM386 646 160 420 244 334 472 560ZM640 392 414 164 500 80 726 306ZM824 800 302 278 358 222 880 744Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">gavel</span></span>Second person</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="19" data-sel="" role="button" tabindex="-1"
+                      aria-label="Publish daily check list v4 – open"><span class="ic"><span class="ms msv"
+                          data-i="publish"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M440 800V474L336 578L280 520L480 320L680 520L624 578L520 474V800ZM160 360V240Q160 207 184 184Q207 160 240 160H720Q753 160 776 184Q800 207 800 240V360H720V240Q720 240 720 240Q720 240 720 240H240Q240 240 240 240Q240 240 240 240V360Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">publish</span></span></span>
+                      <div class="tx"><b>Publish daily check list v4</b><span>Fleet · Drafted by Dave Evans</span></div>
+                      <span class="wf-st k-amber ant-tag ant-tag-outlined ant-tag-warning tg-nw" title="person"><span
+                          class="ms msv" data-i="schedule"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">schedule</span></span>Second person</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="22" data-sel="EVT-2026-044" role="button"
+                      tabindex="-1" aria-label="Submit CQC notification – EVT-2026-044 – open"><span class="ic"><span
+                          class="ms msv" data-i="outgoing_mail"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M720 800 664 744 727 680H560V600H727L664 536L720 480L880 640ZM160 680Q127 680 104 656Q80 633 80 600V200Q80 167 104 144Q127 120 160 120H680Q713 120 736 144Q760 167 760 200V404Q750 402 740 401Q730 400 720 400Q710 400 700 400Q690 401 680 403V256L416 440L160 257V600Q160 600 160 600Q160 600 160 600H483Q481 610 480 620Q480 630 480 640Q480 650 481 660Q482 670 484 680ZM218 200 416 342 620 200ZM160 600Q160 518 160 460Q160 403 160 403V256Q160 242 160 228Q160 214 160 200Q160 214 160 228Q160 243 160 257V600Q160 600 160 600Q160 600 160 600Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">outgoing_mail</span></span></span>
+                      <div class="tx"><b>Submit CQC notification – EVT-2026-044</b><span>Incidents · Serious injury ·
+                          drafted by Dr. Helen Price</span></div><span
+                        class="wf-st k-amber ant-tag ant-tag-outlined ant-tag-warning tg-nw" title="scheduleDraft"><span
+                          class="ms msv" data-i="schedule"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">schedule</span></span>Draft</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="23" data-sel="" role="button" tabindex="-1"
+                      aria-label="Publish audit template AC-03 – open"><span class="ic"><span class="ms msv"
+                          data-i="publish"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M440 800V474L336 578L280 520L480 320L680 520L624 578L520 474V800ZM160 360V240Q160 207 184 184Q207 160 240 160H720Q753 160 776 184Q800 207 800 240V360H720V240Q720 240 720 240Q720 240 720 240H240Q240 240 240 240Q240 240 240 240V360Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">publish</span></span></span>
+                      <div class="tx"><b>Publish audit template AC-03</b><span>Audits · Supervision and appraisal ·
+                          drafted by Dr. Helen Price</span></div><span
+                        class="wf-st k-amber ant-tag ant-tag-outlined ant-tag-warning tg-nw" title="person"><span
+                          class="ms msv" data-i="schedule"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">schedule</span></span>Second person</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="23" data-sel="" role="button" tabindex="-1"
+                      aria-label="Publish audit template AC-11 – open"><span class="ic"><span class="ms msv"
+                          data-i="publish"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M440 800V474L336 578L280 520L480 320L680 520L624 578L520 474V800ZM160 360V240Q160 207 184 184Q207 160 240 160H720Q753 160 776 184Q800 207 800 240V360H720V240Q720 240 720 240Q720 240 720 240H240Q240 240 240 240Q240 240 240 240V360Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">publish</span></span></span>
+                      <div class="tx"><b>Publish audit template AC-11</b><span>Audits · Governance and oversight ·
+                          drafted by Rachel Hughes</span></div><span
+                        class="wf-st k-amber ant-tag ant-tag-outlined ant-tag-warning tg-nw" title="person"><span
+                          class="ms msv" data-i="schedule"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">schedule</span></span>Second person</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="30" data-sel="" role="button" tabindex="-1"
+                      aria-label="Fit and proper check due – Rachel Hughes – open"><span class="ic"><span class="ms msv"
+                          data-i="verified_user"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M438 622 664 396 607 339 438 508 354 424 297 481ZM480 880Q341 845 250 720Q160 596 160 444V200L480 80L800 200V444Q800 596 710 720Q619 845 480 880ZM480 796Q584 763 652 664Q720 565 720 444V255L480 165L240 255V444Q240 565 308 664Q376 763 480 796ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">verified_user</span></span></span>
+                      <div class="tx"><b>Fit and proper check due – Rachel Hughes</b><span>Governance · Director</span>
+                      </div><span class="wf-st k-amber ant-tag ant-tag-outlined ant-tag-warning tg-nw"
+                        title="in 19 days"><span class="ms msv" data-i="schedule"><svg viewBox="0 0 960 960"
+                            aria-hidden="true" focusable="false">
+                            <path
+                              d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">schedule</span></span>Due in 19 days</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="36" data-sel="" role="button" tabindex="-1"
+                      aria-label="Acknowledge complaint CMP-032 – open"><span class="ic"><span class="ms msv"
+                          data-i="mark_email_read"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M638 880 468 710 524 654 638 768 864 542 920 598ZM480 440 800 240H160ZM480 520 160 320V720Q160 720 160 720Q160 720 160 720H366L446 800H160Q127 800 104 776Q80 753 80 720V240Q80 207 104 184Q127 160 160 160H800Q833 160 856 184Q880 207 880 240V414L800 494V320ZM480 520Q480 520 480 520Q480 520 480 520ZM480 440ZM480 520Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">mark_email_read</span></span></span>
+                      <div class="tx"><b>Acknowledge complaint CMP-032</b><span>Complaints · Staff attitude</span></div>
+                      <span class="wf-st k-amber ant-tag ant-tag-outlined ant-tag-warning tg-nw" title="in 3 days"><span
+                          class="ms msv" data-i="schedule"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">schedule</span></span>Due in 3 days</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="34" data-sel="" role="button" tabindex="-1"
+                      aria-label="12 open shifts or cover needed – open"><span class="ic"><span class="ms msv"
+                          data-i="person_search"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M440 480Q374 480 327 433Q280 386 280 320Q280 254 327 207Q374 160 440 160Q506 160 553 207Q600 254 600 320Q600 386 553 433Q506 480 440 480ZM440 400Q473 400 496 376Q520 353 520 320Q520 287 496 264Q473 240 440 240Q407 240 384 264Q360 287 360 320Q360 353 384 376Q407 400 440 400ZM884 940 756 812Q735 824 711 832Q687 840 660 840Q585 840 532 788Q480 735 480 660Q480 585 532 532Q585 480 660 480Q735 480 788 532Q840 585 840 660Q840 687 832 711Q824 735 812 756L940 884ZM660 760Q702 760 731 731Q760 702 760 660Q760 618 731 589Q702 560 660 560Q618 560 589 589Q560 618 560 660Q560 702 589 731Q618 760 660 760ZM120 800V689Q120 655 137 626Q154 597 184 582Q235 556 299 538Q363 520 441 520Q429 538 420 558Q412 579 407 601Q347 606 300 622Q253 637 221 654Q211 659 206 668Q200 678 200 689V720H407Q412 742 420 762Q429 782 441 800ZM440 320Q440 320 440 320Q440 320 440 320Q440 320 440 320Q440 320 440 320Q440 320 440 320Q440 320 440 320Q440 320 440 320Q440 320 440 320ZM407 720Q407 720 407 720Q407 720 407 720Q407 720 407 720Q407 720 407 720Q407 720 407 720Q407 720 407 720Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">person_search</span></span></span>
+                      <div class="tx"><b>12 open shifts or cover needed</b><span>Shifts · Ravi Patel – Off sick</span>
+                      </div><span class="wf-st k-amber ant-tag ant-tag-outlined ant-tag-warning tg-nw"
+                        title="cover"><span class="ms msv" data-i="schedule"><svg viewBox="0 0 960 960"
+                            aria-hidden="true" focusable="false">
+                            <path
+                              d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">schedule</span></span>Needs cover</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="17" data-sel="" role="button" tabindex="-1"
+                      aria-label="Verify Safeguarding adults &amp; children (level 2) – Kiran Shah – open"><span
+                        class="ic"><span class="ms msv" data-i="verified"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M344 900 268 772 124 740 138 592 40 480 138 368 124 220 268 188 344 60 480 118 616 60 692 188 836 220 822 368 920 480 822 592 836 740 692 772 616 900 480 842ZM378 798 480 754 584 798 640 702 750 676 740 564 814 480 740 394 750 282 640 258 582 162 480 206 376 162 320 258 210 282 220 394 146 480 220 564 210 678 320 702ZM480 480ZM438 622 664 396 608 338 438 508 352 424 296 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">verified</span></span></span>
+                      <div class="tx"><b>Verify Safeguarding adults &amp; children (level 2) – Kiran
+                          Shah</b><span>Onboarding · Uploaded by Sarah Jenkins on 14 Nov 2026</span></div><span
+                        class="wf-st k-blue ant-tag ant-tag-outlined ant-tag-processing tg-nw" title="1d"><span
+                          class="ms msv" data-i="hourglass_top"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M320 800H640V680Q640 614 593 567Q546 520 480 520Q414 520 367 567Q320 614 320 680ZM160 880V800H240V680Q240 619 268 566Q297 512 348 480Q297 448 268 394Q240 341 240 280V160H160V80H800V160H720V280Q720 341 692 394Q663 448 612 480Q663 512 692 566Q720 619 720 680V800H800V880Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">hourglass_top</span></span>Waiting 1d</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="17" data-sel="" role="button" tabindex="-1"
+                      aria-label="Verify Motor insurance – AMB-05 – open"><span class="ic"><span class="ms msv"
+                          data-i="verified"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M344 900 268 772 124 740 138 592 40 480 138 368 124 220 268 188 344 60 480 118 616 60 692 188 836 220 822 368 920 480 822 592 836 740 692 772 616 900 480 842ZM378 798 480 754 584 798 640 702 750 676 740 564 814 480 740 394 750 282 640 258 582 162 480 206 376 162 320 258 210 282 220 394 146 480 220 564 210 678 320 702ZM480 480ZM438 622 664 396 608 338 438 508 352 424 296 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">verified</span></span></span>
+                      <div class="tx"><b>Verify Motor insurance – AMB-05</b><span>Fleet · Uploaded by Dave Evans</span>
+                      </div><span class="wf-st k-blue ant-tag ant-tag-outlined ant-tag-processing tg-nw"
+                        title="hourglass_topWaiting"><span class="ms msv" data-i="hourglass_top"><svg
+                            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M320 800H640V680Q640 614 593 567Q546 520 480 520Q414 520 367 567Q320 614 320 680ZM160 880V800H240V680Q240 619 268 566Q297 512 348 480Q297 448 268 394Q240 341 240 280V160H160V80H800V160H720V280Q720 341 692 394Q663 448 612 480Q663 512 692 566Q720 619 720 680V800H800V880Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">hourglass_top</span></span>Waiting</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="16" data-sel="ST-0094" role="button"
+                      tabindex="-1" aria-label="Start checks for Ben Okoro – open"><span class="ic"><span class="ms msv"
+                          data-i="person_add"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M720 560V440H600V360H720V240H800V360H920V440H800V560ZM360 480Q294 480 247 433Q200 386 200 320Q200 254 247 207Q294 160 360 160Q426 160 473 207Q520 254 520 320Q520 386 473 433Q426 480 360 480ZM40 800V688Q40 654 58 626Q75 597 104 582Q166 551 230 536Q294 520 360 520Q426 520 490 536Q554 551 616 582Q645 597 662 626Q680 654 680 688V800ZM120 720H600V688Q600 677 594 668Q589 659 580 654Q526 627 471 614Q416 600 360 600Q304 600 249 614Q194 627 140 654Q131 659 126 668Q120 677 120 688ZM360 400Q393 400 416 376Q440 353 440 320Q440 287 416 264Q393 240 360 240Q327 240 304 264Q280 287 280 320Q280 353 304 376Q327 400 360 400ZM360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320Q360 320 360 320ZM360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Q360 720 360 720Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">person_add</span></span></span>
+                      <div class="tx"><b>Start checks for Ben Okoro</b><span>Onboarding · Driver</span></div><span
+                        class="wf-st k-grey ant-tag ant-tag-outlined ant-tag-default" title="started"><span
+                          class="ms msv" data-i="radio_button_unchecked"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">radio_button_unchecked</span></span>Not
+                        started</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="22" data-sel="EVT-2026-044" role="button"
+                      tabindex="-1" aria-label="Duty of candour: Written follow-up within 10 working days – open"><span
+                        class="ic"><span class="ms msv" data-i="handshake"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M475 800Q479 800 483 798Q487 796 489 794L817 466Q829 454 834 439Q840 424 840 409Q840 393 834 378Q829 364 817 353L647 183Q636 171 622 166Q607 160 591 160Q576 160 561 166Q546 171 534 183L523 194L597 269Q612 283 619 301Q626 319 626 339Q626 381 598 410Q569 438 527 438Q507 438 488 431Q470 424 456 410L381 336L206 511Q203 514 202 518Q200 521 200 525Q200 533 206 540Q212 546 220 546Q224 546 228 544Q232 542 234 540L370 404L426 460L291 596Q288 599 286 602Q285 606 285 610Q285 618 291 624Q297 630 305 630Q309 630 313 628Q317 626 319 624L455 489L511 545L376 681Q373 683 372 687Q370 691 370 695Q370 703 376 709Q382 715 390 715Q394 715 398 714Q401 712 404 709L540 574L596 630L460 766Q457 769 456 772Q454 776 454 780Q454 788 460 794Q467 800 475 800ZM474 880Q437 880 408 856Q380 831 375 794Q341 789 318 766Q295 743 290 709Q256 704 234 680Q211 657 206 624Q168 619 144 591Q120 563 120 525Q120 505 128 486Q135 468 149 454L381 223L512 354Q514 357 518 358Q522 360 526 360Q535 360 541 354Q547 349 547 340Q547 336 546 332Q544 328 541 326L398 183Q387 171 372 166Q358 160 342 160Q327 160 312 166Q297 171 285 183L144 325Q135 334 129 346Q123 358 121 370Q119 382 121 394Q123 407 129 418L71 476Q54 453 46 426Q38 398 40 370Q42 342 54 316Q66 289 87 268L228 127Q252 104 282 92Q311 80 342 80Q373 80 402 92Q432 104 455 127L466 138L477 127Q501 104 530 92Q560 80 591 80Q622 80 652 92Q681 104 704 127L873 296Q896 319 908 349Q920 379 920 410Q920 441 908 470Q896 500 873 523L545 850Q531 864 512 872Q494 880 474 880ZM375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Q375 320 375 320Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">handshake</span></span></span>
+                      <div class="tx"><b>Duty of candour: Written follow-up within 10 working days</b><span>Incidents ·
+                          EVT-2026-044 · Patient slipped from carry chair on stairs</span></div><span
+                        class="wf-st k-grey ant-tag ant-tag-outlined ant-tag-default" title="27 Nov"><span
+                          class="ms msv" data-i="radio_button_unchecked"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">radio_button_unchecked</span></span>Due 27
+                        Nov</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="38" data-sel="" role="button" tabindex="-1"
+                      aria-label="CQC notification NTF-08 – open"><span class="ic"><span class="ms msv"
+                          data-i="send"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M120 800V160L880 480ZM200 680 674 480 200 280V420L440 480L200 540ZM200 680V480V280V420V540Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">send</span></span></span>
+                      <div class="tx"><b>CQC notification NTF-08</b><span>Notifications · Registered Manager absence (28
+                          days or more)</span></div><span class="wf-st k-grey ant-tag ant-tag-outlined ant-tag-default"
+                        title="27 Nov"><span class="ms msv" data-i="radio_button_unchecked"><svg viewBox="0 0 960 960"
+                            aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">radio_button_unchecked</span></span>Due 27
+                        Nov</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="20" data-sel="" role="button" tabindex="-1"
+                      aria-label="Reallocate J-105 (13:00) – open"><span class="ic"><span class="ms msv"
+                          data-i="swap_horiz"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M280 800 80 600 280 400 336 457 233 560H520V640H233L336 743ZM680 560 624 503 727 400H440V320H727L624 217L680 160L880 360Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">swap_horiz</span></span></span>
+                      <div class="tx"><b>Reallocate J-105 (13:00)</b><span>Planner · AMB-03 is blocked</span></div><span
+                        class="wf-st k-red ant-tag ant-tag-outlined ant-tag-error tg-nw" title="vehicle"><span
+                          class="ms msv" data-i="error"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 680Q497 680 508 668Q520 657 520 640Q520 623 508 612Q497 600 480 600Q463 600 452 612Q440 623 440 640Q440 657 452 668Q463 680 480 680ZM440 520H520V280H440ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">error</span></span>Blocked vehicle</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="20" data-sel="" role="button" tabindex="-1"
+                      aria-label="Reallocate J-109 (15:30) – open"><span class="ic"><span class="ms msv"
+                          data-i="swap_horiz"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M280 800 80 600 280 400 336 457 233 560H520V640H233L336 743ZM680 560 624 503 727 400H440V320H727L624 217L680 160L880 360Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">swap_horiz</span></span></span>
+                      <div class="tx"><b>Reallocate J-109 (15:30)</b><span>Planner · AMB-03 is blocked</span></div><span
+                        class="wf-st k-red ant-tag ant-tag-outlined ant-tag-error tg-nw" title="vehicle"><span
+                          class="ms msv" data-i="error"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 680Q497 680 508 668Q520 657 520 640Q520 623 508 612Q497 600 480 600Q463 600 452 612Q440 623 440 640Q440 657 452 668Q463 680 480 680ZM440 520H520V280H440ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">error</span></span>Blocked vehicle</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="23" data-sel="ACT-215" role="button"
+                      tabindex="-1" aria-label="Escalated: ACT-215 (Sarah Jenkins) – open"><span class="ic"><span
+                          class="ms msv" data-i="priority_high"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M480 840Q447 840 424 816Q400 793 400 760Q400 727 424 704Q447 680 480 680Q513 680 536 704Q560 727 560 760Q560 793 536 816Q513 840 480 840ZM400 600V120H560V600Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">priority_high</span></span></span>
+                      <div class="tx"><b>Escalated: ACT-215 (Sarah Jenkins)</b><span>Escalations · Update manual
+                          handling risk assessment for powered stretchers</span></div><span
+                        class="wf-st k-red ant-tag ant-tag-outlined ant-tag-error"
+                        title="days overdue · Escalated to Dr. A. Vance"><span class="ms msv" data-i="error"><svg
+                            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 680Q497 680 508 668Q520 657 520 640Q520 623 508 612Q497 600 480 600Q463 600 452 612Q440 623 440 640Q440 657 452 668Q463 680 480 680ZM440 520H520V280H440ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">error</span></span>7 days overdue · Escalated to
+                        Dr. A. Vance</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="23" data-sel="" role="button" tabindex="-1"
+                      aria-label="Escalated: AUD-101 not started – open"><span class="ic"><span class="ms msv"
+                          data-i="priority_high"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 840Q447 840 424 816Q400 793 400 760Q400 727 424 704Q447 680 480 680Q513 680 536 704Q560 727 560 760Q560 793 536 816Q513 840 480 840ZM400 600V120H560V600Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">priority_high</span></span></span>
+                      <div class="tx"><b>Escalated: AUD-101 not started</b><span>Escalations · Auditor Rachel
+                          Hughes</span></div><span class="wf-st k-red ant-tag ant-tag-outlined ant-tag-error"
+                        title="days overdue · Escalated to lead"><span class="ms msv" data-i="error"><svg
+                            viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 680Q497 680 508 668Q520 657 520 640Q520 623 508 612Q497 600 480 600Q463 600 452 612Q440 623 440 640Q440 657 452 668Q463 680 480 680ZM440 520H520V280H440ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">error</span></span>5 days overdue · Escalated to
+                        lead</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="37" data-sel="" role="button" tabindex="-1"
+                      aria-label="Safeguarding SGR-15 not referred – open"><span class="ic"><span class="ms msv"
+                          data-i="shield_person"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 520Q421 520 380 480Q340 439 340 380Q340 321 380 280Q421 240 480 240Q539 240 580 280Q620 321 620 380Q620 439 580 480Q539 520 480 520ZM480 440Q506 440 523 423Q540 406 540 380Q540 354 523 337Q506 320 480 320Q454 320 437 337Q420 354 420 380Q420 406 437 423Q454 440 480 440ZM480 880Q341 845 250 720Q160 596 160 444V200L480 80L800 200V444Q800 596 710 720Q619 845 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 165 240 255V444Q240 498 255 549Q270 600 296 645Q338 624 384 612Q430 600 480 600Q530 600 576 612Q622 624 664 645Q690 600 705 549Q720 498 720 444V255ZM345 710Q374 740 408 762Q442 784 480 796Q518 784 552 762Q586 740 615 710Q584 696 550 688Q516 680 480 680Q444 680 410 688Q376 696 345 710Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">shield_person</span></span></span>
+                      <div class="tx"><b>Safeguarding SGR-15 not referred</b><span>Safeguarding · Financial or material
+                          abuse</span></div><span class="wf-st k-red ant-tag ant-tag-outlined ant-tag-error tg-nw"
+                        title="today"><span class="ms msv" data-i="error"><svg viewBox="0 0 960 960" aria-hidden="true"
+                            focusable="false">
+                            <path
+                              d="M480 680Q497 680 508 668Q520 657 520 640Q520 623 508 612Q497 600 480 600Q463 600 452 612Q440 623 440 640Q440 657 452 668Q463 680 480 680ZM440 520H520V280H440ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">error</span></span>Decide today</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="39" data-sel="" role="button" tabindex="-1"
+                      aria-label="Assess data breach BR-06 – open"><span class="ic"><span class="ms msv"
+                          data-i="gpp_maybe"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 640Q497 640 508 628Q520 617 520 600Q520 583 508 572Q497 560 480 560Q463 560 452 572Q440 583 440 600Q440 617 452 628Q463 640 480 640ZM440 480H520V280H440ZM480 880Q341 845 250 720Q160 596 160 444V200L480 80L800 200V444Q800 596 710 720Q619 845 480 880ZM480 796Q584 763 652 664Q720 565 720 444V255L480 165L240 255V444Q240 565 308 664Q376 763 480 796ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">gpp_maybe</span></span></span>
+                      <div class="tx"><b>Assess data breach BR-06</b><span>Data protection · 72-hour ICO clock</span>
+                      </div><span class="wf-st k-red ant-tag ant-tag-outlined ant-tag-error tg-nw" title="running"><span
+                          class="ms msv" data-i="error"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 680Q497 680 508 668Q520 657 520 640Q520 623 508 612Q497 600 480 600Q463 600 452 612Q440 623 440 640Q440 657 452 668Q463 680 480 680ZM440 520H520V280H440ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">error</span></span>Clock running</span>
+                    </div>
+                    <div class="wf-task row-click" data-act="go" data-n="34" data-sel="" role="button" tabindex="-1"
+                      aria-label="Rota: 20 shifts break working-time rules – open"><span class="ic"><span class="ms msv"
+                          data-i="schedule"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M612 668 668 612 520 464V280H440V496ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480ZM480 800Q613 800 706 706Q800 613 800 480Q800 347 706 254Q613 160 480 160Q347 160 254 254Q160 347 160 480Q160 613 254 706Q347 800 480 800Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">schedule</span></span></span>
+                      <div class="tx"><b>Rota: 20 shifts break working-time rules</b><span>Rota · Approve an exception
+                          or change the rota</span></div><span
+                        class="wf-st k-red ant-tag ant-tag-outlined ant-tag-error tg-nw" title="a decision"><span
+                          class="ms msv" data-i="error"><svg viewBox="0 0 960 960" aria-hidden="true" focusable="false">
+                            <path
+                              d="M480 680Q497 680 508 668Q520 657 520 640Q520 623 508 612Q497 600 480 600Q463 600 452 612Q440 623 440 640Q440 657 452 668Q463 680 480 680ZM440 520H520V280H440ZM480 880Q397 880 324 848Q251 817 197 763Q143 709 112 636Q80 563 80 480Q80 397 112 324Q143 251 197 197Q251 143 324 112Q397 80 480 80Q563 80 636 112Q709 143 763 197Q817 251 848 324Q880 397 880 480Q880 563 848 636Q817 709 763 763Q709 817 636 848Q563 880 480 880ZM480 800Q614 800 707 707Q800 614 800 480Q800 346 707 253Q614 160 480 160Q346 160 253 253Q160 346 160 480Q160 614 253 707Q346 800 480 800ZM480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Q480 480 480 480Z">
+                            </path>
+                          </svg><span class="mst" aria-hidden="true">error</span></span>Needs a decision</span>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <div class="wk-other"><label><span>See someone else’s inbox</span><select data-chg="asRoleSel"
+                    aria-label="Switch person" class="ant-sel">
+                    <option value="">Choose a person…</option>
+                    <option value="dir">Rachel Hughes · Director (deputy Registered Manager) (19)</option>
+                    <option value="hr">Sarah Jenkins · HR Lead (23)</option>
+                    <option value="fleet">Dave Evans · Fleet Lead (8)</option>
+                    <option value="gov">Dr. Helen Price · Governance &amp; IPC Lead (18)</option>
+                    <option value="disp">Priya Nair · Dispatcher (10)</option>
+                    <option value="crew">Alex Morgan · Crew – Paramedic / Driver (8)</option>
+                    <option value="cand">Jordan Reed · Candidate (portal) (3)</option>
+                  </select></label></div>
+              <section class="wf-card ant-card ant-card-bordered">
+                <div class="wf-ch ant-card-head">
+                  <div class="ant-card-head-wrapper">
+                    <div class="ant-card-head-title">
+                      <h2>Guided walkthrough – each step switches person</h2>
+                    </div>
+                  </div>
+                </div>
+                <div class="ant-card-body">
+                  <p class="wf-mut">Click a step to become that person and open the right record. Try doing a step as
+                    the wrong person to see the rule that blocks it.</p>
+                  <div class="wf-grid">
+                    <div>
+                      <h3 style="margin:.2rem 0 .5rem">Workflow 1 · Onboarding a new crew member</h3>
+                      <ol style="margin:0;padding-left:1.1rem">
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="hr" data-n="16"
+                            data-sel="ST-0051" tabindex="-1"><b>Sarah Jenkins</b> (HR Lead)</a> – HR chases Jordan
+                          Reed’s overdue occupational health and references, and verifies the DBS the candidate
+                          uploaded.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="gov" data-n="17"
+                            data-sel="" tabindex="-1"><b>Dr. Helen Price</b> (Governance &amp; IPC Lead)</a> –
+                          Governance verifies Kiran Shah’s safeguarding certificate – HR uploaded it, so HR is blocked
+                          from verifying it.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="hr" data-n="16"
+                            data-sel="ST-0072" tabindex="-1"><b>Sarah Jenkins</b> (HR Lead)</a> – HR submits Kiran Shah
+                          for approval once every check is green.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="rm" data-n="16"
+                            data-sel="ST-0088" tabindex="-1"><b>Dr. A. Vance</b> (Registered Manager)</a> – The
+                          Registered Manager approves Maya Collins as Technician (or returns the file with a reason).
+                        </li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="hr" data-n="16"
+                            data-sel="ST-0088" tabindex="-1"><b>Sarah Jenkins</b> (HR Lead)</a> – HR marks Maya active;
+                          the planner now checks her readiness on every shift.</li>
+                      </ol>
+                    </div>
+                    <div>
+                      <h3 style="margin:.2rem 0 .5rem">Workflow 1 · Training &amp; supervision</h3>
+                      <ol style="margin:0;padding-left:1.1rem">
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="hr" data-n="18"
+                            data-sel="" tabindex="-1"><b>Sarah Jenkins</b> (HR Lead)</a> – HR verifies group
+                          manual-handling session TS-031, which brings Lee Davies back into date.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="hr" data-n="18"
+                            data-sel="" tabindex="-1"><b>Sarah Jenkins</b> (HR Lead)</a> – HR confirms Alex Morgan’s
+                          supervision request and rebooks Lee’s missed one.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="crew" data-n="26"
+                            data-sel="" tabindex="-1"><b>Alex Morgan</b> (Crew – Paramedic / Driver)</a> – Alex uploads
+                          a certificate, requests supervision and asks for a correction.</li>
+                      </ol>
+                    </div>
+                    <div>
+                      <h3 style="margin:.2rem 0 .5rem">Workflow 2 · Ambulance checks and defects</h3>
+                      <ol style="margin:0;padding-left:1.1rem">
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="crew" data-n="19"
+                            data-sel="" tabindex="-1"><b>Alex Morgan</b> (Crew – Paramedic / Driver)</a> – Alex does a
+                          daily check on AMB-05 and fails a critical item – a stop-use defect is raised and the vehicle
+                          blocked.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="disp" data-n="20"
+                            data-sel="" tabindex="-1"><b>Priya Nair</b> (Dispatcher)</a> – The dispatcher reallocates
+                          the blocked vehicle’s jobs.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="fleet" data-n="20"
+                            data-sel="DEF-082" tabindex="-1"><b>Dave Evans</b> (Fleet Lead)</a> – The Fleet Lead signs
+                          off the AMB-03 tail-lift repair.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="fleet" data-n="20"
+                            data-sel="DEF-080" tabindex="-1"><b>Dave Evans</b> (Fleet Lead)</a> – The Fleet Lead tries
+                          to return AMB-02 to service – blocked: a second person must.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="rm" data-n="20"
+                            data-sel="DEF-080" tabindex="-1"><b>Dr. A. Vance</b> (Registered Manager)</a> – The
+                          Registered Manager returns AMB-02 to service.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="rm" data-n="17"
+                            data-sel="" tabindex="-1"><b>Dr. A. Vance</b> (Registered Manager)</a> – The Registered
+                          Manager verifies AMB-05’s insurance renewal.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="disp" data-n="21"
+                            data-sel="AMB-01" tabindex="-1"><b>Priya Nair</b> (Dispatcher)</a> – The dispatcher runs the
+                          readiness check before allocating a crew.</li>
+                      </ol>
+                    </div>
+                    <div>
+                      <h3 style="margin:.2rem 0 .5rem">Workflow 3 · Incidents, investigation, audits</h3>
+                      <ol style="margin:0;padding-left:1.1rem">
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="crew" data-n="22"
+                            data-sel="" tabindex="-1"><b>Alex Morgan</b> (Crew – Paramedic / Driver)</a> – Alex reports
+                          an incident (try ticking “someone still at risk”).</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="gov" data-n="22"
+                            data-sel="EVT-2026-045" tabindex="-1"><b>Dr. Helen Price</b> (Governance &amp; IPC Lead)</a>
+                          – Governance triages the oxygen near miss, investigates, records learning and raises actions.
+                        </li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="rm" data-n="22"
+                            data-sel="EVT-2026-044" tabindex="-1"><b>Dr. A. Vance</b> (Registered Manager)</a> – The
+                          Registered Manager records the CQC submission and duty-of-candour steps for the carry-chair
+                          fall.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="gov" data-n="23"
+                            data-sel="" tabindex="-1"><b>Dr. Helen Price</b> (Governance &amp; IPC Lead)</a> –
+                          Governance verifies ACT-218 evidence and conducts the AUD-104 recruitment audit.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="fleet" data-n="23"
+                            data-sel="" tabindex="-1"><b>Dave Evans</b> (Fleet Lead)</a> – The Fleet Lead uploads
+                          evidence for an action from the audit.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="rm" data-n="25"
+                            data-sel="" tabindex="-1"><b>Dr. A. Vance</b> (Registered Manager)</a> – The Registered
+                          Manager sees what is escalating and sets a deputy.</li>
+                        <li style="margin-bottom:.45rem"><a href="#" data-act="asRole" data-r="aud" data-n="24"
+                            data-sel="" tabindex="-1"><b>J. Whitmore</b> (External auditor (read-only))</a> – The
+                          external auditor reads the inspection view (read-only, logged).</li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <div id="toast" class="ant-message-notice-wrapper" role="status" aria-live="polite"></div>
+  <div id="idleW" class="idlew" hidden role="status"></div>
+  <div id="lockS" class="lockscr" hidden></div>
+  <div id="cmdk" class="cmdk" hidden>
+    <div class="cmdk-scrim" data-k="close"></div>
+    <div class="cmdk-box ant-modal-container" role="dialog" aria-modal="true" aria-label="Search">
+      <div class="cmdk-in"><span class="ms msv" data-i="search"><svg viewBox="0 0 960 960" aria-hidden="true"
+            focusable="false">
+            <path
+              d="M784 840 532 588Q502 612 463 626Q424 640 380 640Q271 640 196 564Q120 489 120 380Q120 271 196 196Q271 120 380 120Q489 120 564 196Q640 271 640 380Q640 424 626 463Q612 502 588 532L840 784ZM380 560Q455 560 508 508Q560 455 560 380Q560 305 508 252Q455 200 380 200Q305 200 252 252Q200 305 200 380Q200 455 252 508Q305 560 380 560Z">
+            </path>
+          </svg><span class="mst" aria-hidden="true">search</span></span><input id="cmdkQ"
+          placeholder="Search people, vehicles, defects, incidents, actions, policies, audit entries…"
+          autocomplete="off" aria-label="Search"><kbd>Esc</kbd></div>
+      <div id="cmdkR" class="cmdk-r" role="listbox"></div>
+    </div>
+  </div>
+  <aside id="notif" class="notif ant-drawer-section" hidden aria-label="Notifications"></aside>
+  <div id="tourRing" class="tour-ring" hidden></div>
+  <div id="tourCard" class="tour-card" hidden role="dialog" aria-label="Guided tour"></div>
+  <iframe id="printF" title="Print" style="position:fixed;right:0;bottom:0;width:0;height:0;border:0"></iframe>
+  <script src="/js/bridge-live.js"></script>
+  <script src="/js/sync-engine.js"></script>
+  <script src="/js/extensions.js"></script>
+  <script src="/js/person-file.js"></script>
+  <script src="/js/app-core.js"></script>
+</body>
+</html>
