@@ -1,0 +1,28 @@
+{
+  "name": "healthcare-hub-uk",
+  "version": "1.0.0",
+  "description": "Full-stack Healthcare Hub UK compliance, fleet, staffing, payroll and governance platform",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "azurite": "azurite --silent --location ./storage/azurite --debug ./storage/azurite/debug.log",
+    "db:migrate": "node server/db/migrate.js",
+    "db:seed": "node server/db/seed.js",
+    "db:setup": "node server/db/migrate.js && node server/db/seed.js",
+    "test": "node --test server/tests/*.test.js"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.34.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.2",
+    "pg": "^8.13.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "azurite": "^3.38.0"
+  }
+}
